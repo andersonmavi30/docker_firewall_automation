@@ -1,6 +1,6 @@
 # docker_firewall_automation
 
-🇪🇸 [Versión en Español](README.es.md)
+🇨🇴 [Español](README.es.md)
 
 All-in-one Docker container with everything needed to automate multi-vendor
 firewall management:
