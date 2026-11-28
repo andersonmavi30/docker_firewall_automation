@@ -97,3 +97,17 @@ docker_firewall_automation/
 ## License
 
 MIT
+
+
+---
+
+## 🧭 Current repository scope
+
+Reproducible Docker environment for firewall automation with Python, Ansible and vendor-oriented tooling.
+
+This README is kept aligned with the repository’s current implementation and documentation structure. Contributions, experiments and improvements should preserve reproducibility, security and clear operational intent.
+
+## ✍️ Author
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
